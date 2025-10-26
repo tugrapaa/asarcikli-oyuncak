@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asarcıklı Oyuncak — Tarihçe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f0f4f8;
+      --card:#ffffff;
+      --accent:#2b6ef6;
+      --muted:#6b7280;
+      --red:#c92b2b;
+      --red-light:#e07c7c;
+      --highlight:#f9fafb;
+      --shadow:0 10px 30px rgba(20,30,80,0.06);
+      --dark-gray:#4a4a4a;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Arial; margin:0; background:linear-gradient(180deg,var(--bg),#e6f0ff); color:#111;}
+    .wrap{max-width:960px;margin:40px auto;padding:28px;}
+
+    h1{font-size:48px; margin:0 0 12px; color:var(--red); text-align:center; font-weight:900; letter-spacing:1px; text-transform:uppercase;}
+    .subtitle{display:block; text-align:center; color:var(--muted); font-weight:600; font-size:18px; margin-bottom:18px}
+
+    .card{background:var(--card); border-radius:16px; padding:24px; margin-top:24px; box-shadow:0 8px 24px rgba(20,30,80,0.05); border:1px solid rgba(16,24,63,0.06);}
+    .story{color:var(--accent); font-size:17px; line-height:1.6; white-space:pre-line; text-align:justify;}
+
+    .team{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:24px}
+    .person{background:linear-gradient(180deg,#fff,#f9fafb); border-radius:14px; padding:16px; border:1px solid rgba(16,24,63,0.05); display:flex; align-items:center; gap:14px; transition:transform 0.2s ease,box-shadow 0.2s ease; cursor:pointer; position:relative;}
+    .person:hover{transform:translateY(-4px); box-shadow:0 12px 28px rgba(20,30,80,0.08);}
+    .avatar{width:50px;height:50px;border-radius:12px;display:inline-grid;place-items:center;font-weight:700;background:linear-gradient(180deg,#f3f7ff,#e7f0ff); color:var(--accent); font-size:18px;}
+    .person h4{margin:0;font-size:16px; font-weight:700}
+    .person p{margin:0;font-size:14px}
+
+    .tuğra{color:var(--red)}
+    .eren{color:var(--red-light)}
+    .cinar{color:var(--dark-gray)}
+    .asil{color:var(--dark-gray)}
+
+    .info-box{position:absolute;bottom:-100%;left:0; width:100%; background:var(--highlight); color:#111; padding:12px 14px; border-top:1px solid rgba(16,24,63,0.1); border-radius:0 0 14px 14px; font-size:14px; line-height:1.4; opacity:0; transition:all 0.3s ease; pointer-events:none;}
+    .person.active .info-box{bottom:60px; opacity:1; pointer-events:auto;}
+
+    footer{margin-top:28px; text-align:center; color:var(--muted); font-size:14px}
+    .badge{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(43,110,246,0.12);color:var(--accent);font-weight:600;margin-left:8px; font-size:13px}
+
+    @media (max-width:520px){h1{font-size:32px;padding:0 8px} .wrap{margin:18px auto;padding:16px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>ASARCIKLI OYUNCAK TARİHÇESİ</h1>
+      <div class="subtitle">Samimi hikâyemiz: Küçük adımlarla büyük hayaller</div>
+
+      <div class="card">
+        <p class="story">asarcıklı oyuncak 2023 de kuruldu ankara oyak göksupark sitesinde açılıyordur 2023 de ilk az bişeyler satarak başladık bi yastık kutusunun üstğnde sonra geliştik 2024 de limonata işine başladık oyuncakçı ismini eskişehirden aldı eskişehirli olduğum için orada asarcıklı denen bi bölge olduğu için asarcıklı oldu ismini 2025 de aldı ve hala işletiyoruz ayrıca 2022 de a** ke*** isimli kişiyle sandalyede satıyorduk ama geliştik
+
+İçinde emekleri geçenler
+
+Tuğra paşa ANASIZ(kurucu)
+Eren(başkan yardımcısı)
+Çınar(kıdemli)
+Asil kağan(kıdemli)
+Okuduğunuz için teşekkürler🙂
+-tuğra paşa Anasız</p>
+      </div>
+
+      <div class="card" style="margin-top:20px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <div style="flex:1;min-width:220px">
+          <strong style="display:block;margin-bottom:10px;font-size:16px">Katkıda bulunanlar</strong>
+          <div class="team">
+            <div class="person" onclick="toggleInfo(this)"><div class="avatar">T</div><div><h4 class="tuğra">Tuğra paşa ANASIZ</h4><p class="tuğra">Kurucu</p></div><div class="info-box">2022 de Eskişehirden Ankaraya taşındı</div></div>
+            <div class="person" onclick="toggleInfo(this)"><div class="avatar">E</div><div><h4 class="eren">Eren</h4><p class="eren">Başkan Yardımcısı</p></div><div class="info-box">2023 de tanıştık ve hala iyi arkadaşız</div></div>
+            <div class="person" onclick="toggleInfo(this)"><div class="avatar">Ç</div><div><h4 class="cinar">Çınar</h4><p class="cinar">Kıdemli</p></div><div class="info-box">Aramız o kadar iyi değil ama seviyoruz</div></div>
+            <div class="person" onclick="toggleInfo(this)"><div class="avatar">A</div><div><h4 class="asil">Asil kağan</h4><p class="asil">Kıdemli</p></div><div class="info-box">Tuğra Paşa ANASIZ ın kardeşi</div></div>
+          </div>
+        </div>
+
+        <div style="width:260px;min-width:200px">
+          <div style="border-radius:14px;padding:16px;background:linear-gradient(180deg,#fff,#f9fafb);text-align:center;border:1px solid rgba(16,24,63,0.05); box-shadow:0 6px 20px rgba(20,30,80,0.05)">
+            <strong style="font-size:16px">Hızlı bilgi</strong>
+            <div style="font-size:14px;color:var(--muted);margin-top:8px;line-height:1.4">Kuruluş: 2023<br>Şehir: Ankara<br>Hâlâ faal</div>
+            <div style="margin-top:12px"><span class="badge">Samimi</span><span class="badge" style="margin-left:6px">Yerel</span><span class="badge" style="margin-left:6px">2025 Güncel</span></div>
+          </div>
+        </div>
+      </div>
+
+      <footer>Okuduğun için teşekkürler — sayfayı dilediğin gibi geliştirebiliriz.</footer>
+    </section>
+  </main>
+
+  <script>
+    function toggleInfo(el){
+      el.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
